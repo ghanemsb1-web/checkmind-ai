@@ -1,1 +1,1 @@
-{"name":"CHECKMIND AI","short_name":"CHECKMIND","start_url":"./","display":"standalone","background_color":"#101a16","theme_color":"#101a16","icons":[{"src":"icon.png","sizes":"192x192","type":"image/png"}]}
+{"name": "Ghanem chess", "short_name": "Ghanem chess", "start_url": "./", "display": "standalone", "background_color": "#101a16", "theme_color": "#101a16", "icons": [{"src": "icon.png", "sizes": "192x192", "type": "image/png"}]}
